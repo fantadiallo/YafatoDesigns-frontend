@@ -1,8 +1,8 @@
+import styles from './Footer.module.scss';
 export default function Footer(){
     return(
-        <div className="footer">
-          
-            <div className="footer-Links">
+        <div className={styles.footer}>
+            <div className={styles.FooterLinks}>
                 <a href="#">Contact</a>
                 <a href="#">About</a>
                 <a href="#">Home</a>
