@@ -1,0 +1,17 @@
+
+.footer {
+  width: 100%;
+  text-align: center;
+  padding-top: auto;
+background: $silver-50;
+  bottom: 0;
+  padding: 1rem;
+}
+.FooterLinks{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+  gap: 1rem;
+
+}
